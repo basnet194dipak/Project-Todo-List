@@ -4,16 +4,12 @@ import {
   add_todo,
   delete_todo,
   project_list,
+  persist,
 } from "./util.js";
 
 let view_all = true;
 let project_id = null;
 let todo_id = null;
-
-// three default projects
-add_projects("Learn Odin project");
-add_projects("Learn Python");
-add_projects("Learn Machine Learning");
 
 function delete_project_ui(idx) {
   delete_projects(idx);
@@ -227,6 +223,7 @@ function save_todo(project_idx, todo_idx) {
 
   // Also refresh the todo list
   display_todo();
+  persist();
 }
 
 function delete_todo_ui(todo_key) {

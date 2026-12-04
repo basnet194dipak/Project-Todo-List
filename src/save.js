@@ -4,6 +4,7 @@ import { Todo } from "./todo";
 
 function save_data(project_list) {
   localStorage.setItem("projects", JSON.stringify(project_list));
+  console.log("The data has been saved to localStorage");
 }
 
 function load_data() {
@@ -25,6 +26,7 @@ function load_data() {
     }
   }
 
+  console.log("The data has been loaded from localStorage");
   return project_list;
 }
 
